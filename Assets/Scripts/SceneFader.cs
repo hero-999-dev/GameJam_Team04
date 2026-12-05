@@ -29,6 +29,17 @@ public class SceneFader : MonoBehaviour
         yield return Fade(0f, 1f);
         SceneManager.LoadScene(sceneName);
     }
+    public static void Play(System.Action onBlack)
+    {
+        instance.StartCoroutine(instance.FadeAndDo(onBlack));
+    }
+
+    IEnumerator FadeAndDo(System.Action onBlack)
+    {
+        yield return Fade(0f, 1f);
+        onBlack();
+        yield return Fade(1f, 0f);
+    }
 
     IEnumerator Fade (float from, float to)
     {
@@ -40,4 +51,5 @@ public class SceneFader : MonoBehaviour
             yield return null;
         }
     }
+    
 }
