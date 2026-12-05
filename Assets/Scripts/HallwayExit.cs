@@ -2,7 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class RoomExit : MonoBehaviour
+public class HallwayExit : MonoBehaviour
 {
 
     [SerializeField] private Transform player;
