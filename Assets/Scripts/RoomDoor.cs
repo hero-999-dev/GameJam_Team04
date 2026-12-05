@@ -36,7 +36,7 @@ public class RoomDoor : MonoBehaviour
 
         if (mouse.leftButton.wasPressedThisFrame && overDoor)
         {
-            ChangeRoom();
+            SceneFader.Play(ChangeRoom);
         }
 
     }

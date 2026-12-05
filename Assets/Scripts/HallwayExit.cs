@@ -74,7 +74,7 @@ public class HallwayExit : MonoBehaviour
 
             if(clickArea.OverlapPoint(clickPosition) == true)
             {
-                ChangeRoom();
+                SceneFader.Play(ChangeRoom);
             }
 
 
