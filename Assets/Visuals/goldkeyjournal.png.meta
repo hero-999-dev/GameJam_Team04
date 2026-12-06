@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8b16e027a5804d64aaf2321177275e63
+guid: 270e324d1b1324542bf78b495b10dc52
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1504143904006215635
-    second: hankierchief_0
+      213: -5809249656379219689
+    second: goldkeyjournal_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: hankierchief_0
+      name: goldkeyjournal_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
+        x: 193
+        y: 82
+        width: 20
+        height: 21
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3d71c5159eacfd410800000000000000
-      internalID: 1504143904006215635
+      spriteID: 711e4fb5736616fa0800000000000000
+      internalID: -5809249656379219689
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      hankierchief_0: 1504143904006215635
+      goldkeyjournal_0: -5809249656379219689
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

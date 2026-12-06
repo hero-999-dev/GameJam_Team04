@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class DialogueBox : MonoBehaviour
 {
@@ -24,6 +25,15 @@ public class DialogueBox : MonoBehaviour
     private string eightt;
     private string ninet;
     private string tent;
+
+    private UnityEvent finishAction;
+    private bool fadeOnFinish;
+
+    public void SetAfterDialogue(UnityEvent action, bool fade)
+    {
+        finishAction = action;
+        fadeOnFinish = fade;
+    }
 
     public void extraMessages(string second, string third, string fourth, string fifth, string six, string seven, string eight, string nine, string ten)
     {
@@ -117,6 +127,20 @@ public class DialogueBox : MonoBehaviour
             {
                 introMaid.GetComponent<BoxCollider2D>().enabled = false;
                 SceneFader.Play(RemoveMaid);
+            }
+
+            if (finishAction != null)
+            {
+                if (fadeOnFinish)
+                {
+                    SceneFader.Play(finishAction.Invoke);
+                }
+                else
+                {
+                    finishAction.Invoke();
+                }
+
+                finishAction = null;
             }
 
             return;

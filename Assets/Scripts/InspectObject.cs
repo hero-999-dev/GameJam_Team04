@@ -22,6 +22,9 @@ public class InspectObject : MonoBehaviour
 
     [SerializeField] private UnityEvent onInspect = new UnityEvent();
 
+    [SerializeField] private UnityEvent afterDialogue = new UnityEvent();
+    [SerializeField] private bool fadeAfterDialogue;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -59,6 +62,7 @@ public class InspectObject : MonoBehaviour
             {
                 DialogueBox dialogueBox = messagePanel.GetComponent<DialogueBox>();
                 dialogueBox.extraMessages(secondMessage, thirdMessage, fourthMessage, fifthMessage, sixt, sevent, eightt, ninet, tent);
+                dialogueBox.SetAfterDialogue(afterDialogue, fadeAfterDialogue);
 
                 text.text = message;
                 messagePanel.SetActive(true);
