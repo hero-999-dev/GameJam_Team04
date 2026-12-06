@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 public class InspectObject : MonoBehaviour
@@ -9,7 +10,10 @@ public class InspectObject : MonoBehaviour
     [SerializeField] private GameObject messagePanel;
     [SerializeField] private TMP_Text text;
     [SerializeField] private string message;
+    [SerializeField] private string secondMessage;
+    [SerializeField] private string thirdMessage;
 
+    [SerializeField] private UnityEvent onInspect = new UnityEvent();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,6 +24,11 @@ public class InspectObject : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+        if (messagePanel != null && messagePanel.activeInHierarchy)
+        {
+            return;
+        }
 
         Mouse mouse = Mouse.current;
 
@@ -41,8 +50,12 @@ public class InspectObject : MonoBehaviour
 
             if (clickArea.OverlapPoint(mousePosition) == true)
             {
+                DialogueBox dialogueBox = messagePanel.GetComponent<DialogueBox>();
+                dialogueBox.extraMessages(secondMessage, thirdMessage);
+
                 text.text = message;
                 messagePanel.SetActive(true);
+                onInspect.Invoke();
             }
         }
 
