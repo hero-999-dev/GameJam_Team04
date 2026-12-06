@@ -12,6 +12,13 @@ public class InspectObject : MonoBehaviour
     [SerializeField] private string message;
     [SerializeField] private string secondMessage;
     [SerializeField] private string thirdMessage;
+    [SerializeField] private string fourthMessage;
+    [SerializeField] private string fifthMessage;
+    [SerializeField] private string sixt;
+    [SerializeField] private string sevent;
+    [SerializeField] private string eightt;
+    [SerializeField] private string ninet;
+    [SerializeField] private string tent;
 
     [SerializeField] private UnityEvent onInspect = new UnityEvent();
 
@@ -51,7 +58,7 @@ public class InspectObject : MonoBehaviour
             if (clickArea.OverlapPoint(mousePosition) == true)
             {
                 DialogueBox dialogueBox = messagePanel.GetComponent<DialogueBox>();
-                dialogueBox.extraMessages(secondMessage, thirdMessage);
+                dialogueBox.extraMessages(secondMessage, thirdMessage, fourthMessage, fifthMessage, sixt, sevent, eightt, ninet, tent);
 
                 text.text = message;
                 messagePanel.SetActive(true);

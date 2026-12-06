@@ -16,10 +16,26 @@ public class DialogueBox : MonoBehaviour
     private string secondMessage;
     private string thirdMessage;
 
-    public void extraMessages(string second, string third)
+    private string fourthMessage;
+
+    private string fifthMessage;
+    private string sixt;
+    private string sevent;
+    private string eightt;
+    private string ninet;
+    private string tent;
+
+    public void extraMessages(string second, string third, string fourth, string fifth, string six, string seven, string eight, string nine, string ten)
     {
         secondMessage = second;
         thirdMessage = third;
+        fourthMessage = fourth;
+        fifthMessage = fifth;
+        sixt = six;
+        sevent = seven;
+        eightt = eight;
+        ninet = nine;
+        tent = ten;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -57,6 +73,41 @@ public class DialogueBox : MonoBehaviour
         {
             text.text = thirdMessage;
             thirdMessage = "";
+        }
+        else if (!string.IsNullOrEmpty(fourthMessage))
+        {
+            text.text = fourthMessage;
+            fourthMessage = "";
+        }
+        else if (!string.IsNullOrEmpty(fifthMessage))
+        {
+            text.text = fifthMessage;
+            fifthMessage = "";
+        }
+        else if (!string.IsNullOrEmpty(sixt))
+        {
+            text.text = sixt;
+            sixt = "";
+        }
+        else if (!string.IsNullOrEmpty(sevent))
+        {
+            text.text = sevent;
+            sevent = "";
+        }
+        else if (!string.IsNullOrEmpty(eightt))
+        {
+            text.text = eightt;
+            eightt = "";
+        }
+        else if (!string.IsNullOrEmpty(ninet))
+        {
+            text.text = ninet;
+            ninet = "";
+        }
+        else if (!string.IsNullOrEmpty(tent))
+        {
+            text.text = tent;
+            tent = "";
         }
         else
         {
