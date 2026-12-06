@@ -58,7 +58,7 @@ public class DialogueBox : MonoBehaviour
     void Update()
     {
         elapse = elapse + Time.deltaTime;
-        text.maxVisibleCharacters = (int)(elapse * 20f);
+        text.maxVisibleCharacters = (int)(elapse * 50f);
     }
 
     private void OnEnable()

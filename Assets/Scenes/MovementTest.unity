@@ -3736,7 +3736,7 @@ MonoBehaviour:
   clickArea: {fileID: 1048930226}
   messagePanel: {fileID: 183445756}
   text: {fileID: 1408712002}
-  message: 
+  message: Hope you can forgive me when I arrive next to you...
   secondMessage: 
   thirdMessage: 
   fourthMessage: 
@@ -7285,7 +7285,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1504143904006215635, guid: 8b16e027a5804d64aaf2321177275e63, type: 3}
+  m_Sprite: {fileID: 1191791605599010336, guid: 6027b838d2fe81a46b86ca79f81bb891, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7883,6 +7883,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 2100000239}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
       - m_Target: {fileID: 2100000144}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
@@ -8031,18 +8043,6 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 337519837}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 2100000157}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
@@ -8241,7 +8241,7 @@ GameObject:
   - component: {fileID: 2100000159}
   - component: {fileID: 2100000160}
   m_Layer: 3
-  m_Name: BurgundyBookKeyInspect
+  m_Name: BlueBookKeyInspect
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8256,7 +8256,7 @@ Transform:
   m_GameObject: {fileID: 2100000157}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 9.57899, y: -0.4615804, z: 0}
+  m_LocalPosition: {x: 7.84, y: 1.3, z: 0}
   m_LocalScale: {x: 0.61, y: 1.49, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8296,7 +8296,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -1.7608762, y: 0.013711892}
+  m_Offset: {x: -2.6690784, y: -0.22354117}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -8306,7 +8306,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.59226894, y: 0.36632752}
+  m_Size: {x: 0.60956764, y: 0.41590273}
   m_EdgeRadius: 0
 --- !u!114 &2100000160
 MonoBehaviour:
@@ -8321,8 +8321,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InspectObject
   clickArea: {fileID: 2100000159}
-  messagePanel: {fileID: 2100000189}
-  text: {fileID: 2100000198}
+  messagePanel: {fileID: 183445756}
+  text: {fileID: 1408712002}
   message: There is a key here
   secondMessage: 
   thirdMessage: 
