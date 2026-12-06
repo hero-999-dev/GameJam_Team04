@@ -530,8 +530,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Lina Belikava
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -703,8 +703,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Taha Sahin
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -972,8 +972,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: BACK
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1444,8 +1444,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Hasan Soner Demir
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1685,8 +1685,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Baturalp Aydeniz
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1858,8 +1858,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Joanna Pelc
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2269,8 +2269,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Hero
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2538,8 +2538,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: CREDITS
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
-  m_sharedMaterial: {fileID: 7311489769386470889, guid: 2c235fb7b89d4b6408f57fda5c9a4909, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
+  m_sharedMaterial: {fileID: 2446699363257371866, guid: 7d869b1ed3e180d42838ffe21a31d542, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

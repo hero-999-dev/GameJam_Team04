@@ -10,6 +10,11 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float rightLimit = 10f;
 
 
+    [SerializeField] private GameObject introduceMaid;
+
+    [SerializeField] private GameObject dialoguePanel;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,6 +26,18 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // If text panel open dont interacth bro !
+        if (dialoguePanel != null && dialoguePanel.activeInHierarchy)
+        {
+            return;
+        }
+
+        //Maid action
+        if (introduceMaid != null && introduceMaid.activeInHierarchy)
+        {
+            return;
+        }
+
         //Movement
         Keyboard keyboard = Keyboard.current;
 
