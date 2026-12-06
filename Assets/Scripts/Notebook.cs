@@ -30,10 +30,10 @@ public class Notebook : MonoBehaviour
 
         Keyboard keyboard = Keyboard.current;
 
-        if(bedromExit != null)
+        if (keyboard != null && keyboard.tabKey.wasPressedThisFrame)
         {
-            bedromExit.SetActive(!NotebookImage.activeSelf);
+            NotebookImage.SetActive(!NotebookImage.activeSelf);
         }
-        
+
     }
 }
