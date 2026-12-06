@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using UnityFigmaBridge.Runtime.UI;
 
 public class FigmaMenuButtons : MonoBehaviour
 {
@@ -10,15 +11,56 @@ public class FigmaMenuButtons : MonoBehaviour
 
     Button backButton;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    static void Init()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+        SceneManager.sceneLoaded += OnSceneLoaded;
+        FindMenus();
+    }
+
+    static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        FindMenus();
+    }
+
+    static void FindMenus()
+    {
+        foreach (PrototypeFlowController flow in FindObjectsByType<PrototypeFlowController>(FindObjectsSortMode.None))
+        {
+            if (flow.OnScreenChanged != null) flow.OnScreenChanged.AddListener(AddToScreen);
+            if (flow.CurrentScreenInstance != null) AddToScreen(flow.CurrentScreenInstance.name, flow.CurrentScreenInstance);
+        }
+    }
+
+    static void AddToScreen(string screenName, GameObject screen)
+    {
+        if (screen.GetComponent<FigmaMenuButtons>() == null) screen.AddComponent<FigmaMenuButtons>();
+    }
+
     void Awake()
     {
         GetComponent<RectTransform>().pivot = new Vector2(0.5f, 0.5f);
 
         foreach (TMP_Text text in GetComponentsInChildren<TMP_Text>(true))
         {
+            text.textWrappingMode = TextWrappingModes.NoWrap;
+            text.overflowMode = TextOverflowModes.Overflow;
+
             if (text.transform.parent == null) continue;
             Button button = text.transform.parent.GetComponent<Button>();
             if (button == null) continue;
+
+            text.text = text.text.Trim();
+            ContentSizeFitter fitter = text.GetComponent<ContentSizeFitter>();
+            if (fitter != null) fitter.enabled = false;
+            RectTransform rt = text.rectTransform;
+            rt.anchorMin = Vector2.zero;
+            rt.anchorMax = Vector2.one;
+            rt.pivot = new Vector2(0.5f, 0.5f);
+            rt.anchoredPosition = Vector2.zero;
+            rt.sizeDelta = Vector2.zero;
+            text.alignment = TextAlignmentOptions.Center;
 
             string label = text.text.Trim().ToUpper();
             if (label == "ENTER GAME") button.onClick.AddListener(EnterGame);
